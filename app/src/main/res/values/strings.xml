@@ -1,3 +1,127 @@
 <resources>
-    <string name="app_name">EduTask</string>
+    <string name="app_name">Pengingat Tugas</string>
+
+    <!-- Navigasi -->
+    <string name="nav_tasks">Tugas</string>
+    <string name="nav_courses">Mata Kuliah</string>
+    <string name="nav_summary">Ringkasan</string>
+
+    <!-- Aksi umum -->
+    <string name="action_add_task">Tambah tugas</string>
+    <string name="action_add_course">Tambah mata kuliah</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_ok">OK</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_clear_search">Hapus pencarian</string>
+    <string name="action_more">Menu lainnya</string>
+    <string name="action_open_settings">Buka pengaturan</string>
+
+    <!-- Daftar tugas -->
+    <string name="tasks_title">Tugas</string>
+    <string name="tasks_search_hint">Cari judul tugas</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_incomplete">Belum selesai</string>
+    <string name="filter_completed">Selesai</string>
+    <string name="filter_course_all">Semua mata kuliah</string>
+    <string name="filter_no_course">Tanpa Mata Kuliah</string>
+    <string name="tasks_empty_title">Belum ada tugas</string>
+    <string name="tasks_empty_message">Tambahkan tugas pertama untuk mulai mengingat deadline.</string>
+    <string name="tasks_no_results_title">Tidak ada tugas</string>
+    <string name="task_urgent">Segera</string>
+    <string name="tasks_no_results_message">Coba ubah kata kunci atau filter.</string>
+    <string name="task_completed">Selesai</string>
+    <string name="task_due_now">Deadline tiba</string>
+    <plurals name="task_minutes_left">
+        <item quantity="other">%1$d menit lagi</item>
+    </plurals>
+    <plurals name="task_hours_left">
+        <item quantity="other">%1$d jam lagi</item>
+    </plurals>
+    <plurals name="task_days_left">
+        <item quantity="other">%1$d hari lagi</item>
+    </plurals>
+    <plurals name="task_overdue_minutes">
+        <item quantity="other">Terlambat %1$d menit</item>
+    </plurals>
+    <plurals name="task_overdue_hours">
+        <item quantity="other">Terlambat %1$d jam</item>
+    </plurals>
+    <plurals name="task_overdue_days">
+        <item quantity="other">Terlambat %1$d hari</item>
+    </plurals>
+    <string name="task_no_course">Tanpa Mata Kuliah</string>
+    <string name="task_priority_low">Rendah</string>
+    <string name="task_priority_medium">Sedang</string>
+    <string name="task_priority_high">Tinggi</string>
+    <string name="task_delete_title">Hapus tugas?</string>
+    <string name="task_delete_message">Tugas %1$s akan dihapus permanen.</string>
+
+    <!-- Editor tugas -->
+    <string name="task_editor_title_new">Tambah Tugas</string>
+    <string name="task_editor_title_edit">Edit Tugas</string>
+    <string name="task_title_label">Judul</string>
+    <string name="task_title_placeholder">Contoh: Laporan Praktikum</string>
+    <string name="task_description_label">Deskripsi</string>
+    <string name="task_description_placeholder">Catatan tambahan (opsional)</string>
+    <string name="task_course_label">Mata Kuliah</string>
+    <string name="task_deadline_label">Deadline</string>
+    <string name="task_deadline_time">Jam</string>
+    <string name="task_priority_label">Prioritas</string>
+    <string name="task_status_completed">Tandai selesai</string>
+    <string name="task_save">Simpan Tugas</string>
+    <string name="task_not_found">Tugas tidak ditemukan.</string>
+    <string name="error_title_required">Judul tugas wajib diisi</string>
+    <string name="error_course_required">Pilih mata kuliah</string>
+    <string name="error_save_failed">Gagal menyimpan data. Coba lagi.</string>
+    <string name="course_required_title">Belum ada mata kuliah</string>
+    <string name="course_required_message">Tambahkan mata kuliah terlebih dahulu sebelum membuat tugas.</string>
+    <string name="course_required_action">Tambah Mata Kuliah</string>
+
+    <!-- Daftar mata kuliah -->
+    <string name="courses_title">Mata Kuliah</string>
+    <string name="courses_empty_title">Belum ada mata kuliah</string>
+    <string name="courses_empty_message">Tambahkan mata kuliah untuk mengelompokkan tugas.</string>
+    <plurals name="course_task_count">
+        <item quantity="other">%1$d tugas</item>
+    </plurals>
+    <string name="course_delete_title">Hapus mata kuliah?</string>
+    <string name="course_delete_message">Tugas yang terkait tidak akan dihapus, tetapi kehilangan label mata kuliah.</string>
+
+    <!-- Editor mata kuliah -->
+    <string name="course_editor_title_new">Tambah Mata Kuliah</string>
+    <string name="course_editor_title_edit">Edit Mata Kuliah</string>
+    <string name="course_name_label">Nama Mata Kuliah</string>
+    <string name="course_name_placeholder">Contoh: Pemrograman Mobile</string>
+    <string name="course_lecturer_label">Dosen</string>
+    <string name="course_lecturer_placeholder">Contoh: Budi Santoso</string>
+    <string name="course_color_label">Warna Label</string>
+    <string name="course_color_option">Warna %1$d</string>
+    <string name="course_not_found">Mata kuliah tidak ditemukan.</string>
+    <string name="error_name_required">Nama mata kuliah wajib diisi</string>
+    <string name="course_save">Simpan Mata Kuliah</string>
+
+    <!-- Ringkasan -->
+    <string name="summary_title">Ringkasan</string>
+    <string name="summary_today">Hari ini</string>
+    <string name="summary_week">7 Hari ke Depan</string>
+    <string name="summary_overdue">Terlambat</string>
+    <string name="summary_today_tasks">Tugas hari ini</string>
+    <string name="summary_no_today_tasks">Tidak ada deadline hari ini.</string>
+    <string name="summary_empty_title">Semua terkendali</string>
+    <string name="summary_empty_message">Tidak ada tugas yang perlu dikerjakan.</string>
+    <plurals name="summary_active_count">
+        <item quantity="other">%1$d tugas aktif</item>
+    </plurals>
+
+    <!-- Pengingat -->
+    <string name="notification_channel_name">Pengingat Tugas</string>
+    <string name="notification_channel_description">Notifikasi pengingat deadline tugas</string>
+    <string name="notification_body_with_course">%1$s • %2$s</string>
+    <string name="notification_body_without_course">%1$s</string>
+    <string name="notification_reminder_day">deadline besok</string>
+    <string name="notification_reminder_hour">1 jam lagi</string>
+    <string name="notification_overdue">deadline sudah lewat</string>
+    <string name="exact_alarm_banner">Pengingat tepat waktu nonaktif. Aktifkan izin alarm agar notifikasi tidak tertunda.</string>
 </resources>
